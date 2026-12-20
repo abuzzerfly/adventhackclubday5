@@ -1,0 +1,187 @@
+* {
+    box sizing: border-box;
+}
+
+body {
+    background-color: #FFEE8C;
+    color:#362307;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    min-height: 100vh;
+    padding: 6px 20px 6px 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    align-items: center;
+}
+    
+header h1,
+header p,
+footer p {
+    margin 4px 0;
+}
+
+a {
+    display: block;
+}
+
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: plum;
+    color: rgb(255, 25, 0);
+    border-right: 4px solid red;
+    padding:24px 14px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: rgb(94, 48, 2);
+    font-weight: bold;
+    text-decoration: none;
+
+}
+
+aside a:hover{
+    background:rgb(94, 48, 2);
+    color:plum;
+}
+
+main{
+    position: relative;
+    width: 540px;
+    height: 280px;
+    margin: 170px auto;
+}
+
+section{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    padding-top: 24px;
+    background-color:#da9733;
+    background-image: url("https://cdn.stocksnap.io/img-thumbs/960w/wood-texture_AZLCNRD8T9.jpg");
+    border: 7px solid #362307;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.notebook{
+    width: 170px;
+    height: 205px;
+    margin: 0 auto;
+    background-color: #fff0c2;
+    border-left: 8px solid #976123;
+    padding: 34px 16px 20px 22px;
+    transform:rotate(3deg);
+    box-shadow: inset 14px 0 18px rgba(0, 0, 0, 0.3), 0 6px 14px rgba(0, 0, 0,0.2);
+}
+
+.notebook h2{
+    margin: 0 0 12px;
+    font-size: 1.3 rem;
+}
+
+.notebook p{
+    margin: 0;
+    font-size: 0.95 rem;
+    line-height: 25px;
+}
+
+article,
+figure {
+    margin: 0;
+    padding: 8px;
+    background: #fffdf8;
+    font-size: 0.9rem;
+}
+
+article h2,
+article p {
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.1rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+figure img {
+    width: 110%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+.song {
+    margin: 8px 0 0;
+}
+
+.song a {
+    display: inline-block;
+    padding: 4px 6px;
+    background: #fffdf8;
+    color: #362307;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.drawer{
+    position: absolute;
+    background-color:#a06a19;
+    padding: 15px;
+    border: 6px solid #442706;
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    transition: transform 0.8s ease-in;
+}
+
+#top-drawer{
+    top: -20px;
+    left: 100px;
+    width: 340px;
+    height: 250px;
+    padding-top: 30px;
+
+}
+
+#top-drawer:hover{
+    transform: translateY(-210px);
+}
+
+#second-drawer{
+    top: 30px;
+    left: -20px;
+    width: 180px;
+    height: 215px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+
+}
+
+#second-drawer:hover{
+    transform: translatex(-175px);
+}
+
+
